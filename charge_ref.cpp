@@ -5,6 +5,9 @@ using namespace std;
 
 void charge(int& battery){
     battery += 30;
+    if(battery > 100){
+        battery = 100;
+    }
 }
 
 int main() {

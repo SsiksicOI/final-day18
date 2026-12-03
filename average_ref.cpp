@@ -4,7 +4,7 @@
 #include <vector>
 using namespace std;
 
-double average(const vector<int> temperature){
+double average(const vector<int>& temperature){
     int sum = 0;
 
     for(int i = 0; i < temperature.size(); i++){
